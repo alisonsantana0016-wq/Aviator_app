@@ -4,6 +4,9 @@
       "eas": {
         "projectId": "23d003c7-9b4b-44a4-b1f3-deb38dc0a4ad"
       }
+    },
+    "android": {
+      "package": "com.alisonsantana.aviatorapp"
     }
   }
 }
